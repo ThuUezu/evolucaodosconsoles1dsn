@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evolução dos consoles — 1DSN</title>
+  <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="creeper-explodindo.mp4">
+<link rel="icon" href="logo da aba.jpeg">
+<script>document.documentElement.classList.add('js');</script>
+
+</head>
+<body>
+  <canvas id="particles" aria-hidden></canvas>
+  <canvas id="fx" aria-hidden></canvas>
+
+  <header aria-hidden style="position:fixed;top:12px;left:12px;z-index:999;color:#00ff99;font-weight:700">
+    <h2><strong>Evolução dos Consoles</strong></h2>
+  </header>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="brand">
+      <div class="logo">1º DSN</div>
+      <div style="text-align:left">
+        <h2>Apresenta</h2>
+        <h3><strong>A linha do tempo — Consoles</strong></h3>
+      </div>
+    </div>
+    <h1>Bem-vindos — <span class="typewriter" id="typewriter"></span></h1>
+    <p class="lead">Uma jornada visual pela evolução dos jogos — dos primeiros pixels aos mundos persistentes online. Aperte <strong>Começar</strong>.</p>
+    <div class="hero-ctas">
+      <button class="btn" id="startBtn">Começar</button>
+    </div>
+  </div>
+</section>
+
+<div id="creeper-overlay" hidden aria-hidden="true">
+  <img id="creeper-gif" src="creeper-explodindo.gif" alt="Creeper explodindo">
+</div>
+</div>
+  </section>
+
+  <main id="conteudo">
+
+      <section id="anos70" class="slide reveal" data-theme="0" data-c1="#00ff99" data-c2="#1b1f2a">
+        <div class="bg-gifs bg-behind" aria-hidden="true">
+          <video class="layer active" autoplay muted loop playsinline preload="auto">
+            <source src="tenis.mp4" type="video/mp4">
+          </video>
+
+        </div>
+
+        <div class="card two-column">
+          <div class="media"> 
+            <img src="Magnavox.webp" alt="Magnavox Odyssey">
+          </div>
+          <div class="info">
+            <h2>1ª geração: o nascimento dos vídeo games</h2>
+            <p class="notes">
+              O Magnavox Odyssey (1972) marcou o nascimento dos consoles. Com gráficos simples — apenas pontos na tela —
+              os jogadores usavam sobreposições de plástico para criar cenários. Apesar da inovação, o Odyssey foi
+              ofuscado pelo sucesso do Pong, da Atari, que popularizou os games e abriu as portas para a nova indústria.
+              A diversão era simples, mas revolucionária.
+            </p>
+          </div>
+        </div>
+      </section>
+
+<section id="anos80" class="slide reveal">
+  <div class="pacman-animations" aria-hidden="true">
+  <img id="pacman-saindo"  class="pacman-gif pacman-saindo-gif"  src="PAC-MAN-saindo.gif"  data-restart-on-view>
+
+  <img id="pacman-fugindo" class="pacman-gif pacman-fugindo-gif" src="PAC-MAN-fugindo.gif" data-restart-on-view>
+  </div>
+
+  <div class="card two-column">
+    <div class="media"> 
+<img src="atari2600.jfif " alt="Atari 2600" class="atari-img">
+    </div>
+    <div class="info">
+      <h2>2ª geração: o sucesso do Atari e o crash de 1983</h2>
+      <p class="notes">
+        Com o Atari 2600, os consoles ganharam cartuchos e gráficos mais complexos. Jogos como Pac-Man e Space Invaders
+        marcaram a cultura pop. A geração popularizou os videogames em casa, mas sofreu com o crash de 1983, causado
+        pelo excesso de jogos de baixa qualidade. A indústria só se recuperaria com a chegada da Nintendo.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+    <section id="anos90" class="slide reveal">
+      <img src="Mario Sticker by Gaming GIFs.gif" alt="Mario pulando" class="gif-mario" >
+
+      <div class="card two-column">
+        <div class="media">
+          <img src="mario.jpeg" alt="SUPER MARIO BROS">
+        </div>
+        <div class="info">
+          <h2>3ª geração: o surgimento da Nintendo</h2>
+          <p class="notes">
+            A Terceira Geração marcou a recuperação da indústria após o crash de 1983. Consoles como o Nintendinho (NES) e o Master System
+            popularizaram jogos em casa, trazendo inovações como rolagem lateral, sprites e música em chiptune. Surgiram clássicos como
+            Super Mario Bros. e The Legend of Zelda, que definiram padrões de design e mostram como a criatividade superava as limitações
+            técnicas da época.
+          </p>
+        </div>
+      </div>
+    </section>
+
+<section id="anos2000-a" class="slide reveal">
+  <div class="card two-column">
+    <div class="media">
+      <img src="mario vs sonic.jpeg" alt="consoles">
+    </div>
+    <div class="info">
+      <h2>4ª geração: a guerra dos consoles</h2>
+      <p class="notes">
+        SNES e Mega Drive protagonizaram a “guerra dos consoles”, elevando os padrões de som, gráficos e jogabilidade.
+        A competição impulsionou inovações como o Mode 7 e gêneros como RPGs, lutas e plataformas. Foi uma era marcante
+        na consolidação dos videogames como forma de entretenimento global.
+      </p>
+    </div>
+  </div>
+
+  <!-- Pista dos corredores -->
+  <div class="duo-run" aria-hidden="true">
+    <!-- se for GIF: -->
+    <img class="runner sonic" src="sonic correndo.gif" alt="" >
+    <img class="runner mario" src="mario corendoooooo.gif" alt="" >
+
+    <!-- se o seu Mario for .mp4, troque a linha de cima por:
+    <video class="runner mario" autoplay muted loop playsinline>
+      <source src="mario correndo.mp4" type="video/mp4">
+    </video> -->
+  </div>
+</section>
+
+
+<section id="anos2010" class="slide reveal">
+  <div class="card two-column">
+    <div class="media">
+      <img src="Quinta.jpeg" alt="Quinta geração">
+    </div>
+    <div class="info">
+      <h2>5ª geração: a revolução dos 3D</h2>
+          <p class="notes">
+A 5ª geração dos videogames (1998-2006) trouxe a revolução dos gráficos 3D, com a transição de 2D para mundos tridimensionais. O PlayStation 2 liderou, enquanto o Nintendo 64 e o Sega Saturn trouxeram inovações. O uso de CDs permitiu jogos mais longos e com melhor áudio e vídeo. Títulos como Final Fantasy VII, Metal Gear Solid e Super Mario 64 marcaram época, tornando os games mais imersivos e popularizando o mercado</p>
+      </p>
+    </div>
+  </div>
+  <img src="spin-unscreen.gif" alt="Zelda" class="gif-leon" >
+</section>
+
+
+    <section id="anos2010" id="geracao6" class="slide reveal">
+
+       <img src="metalgear-unscreen.gif" alt="Snake (Metal Gear)" class="gif-mgs" >
+
+  <div class="card two-column">
+        <div class="media">
+          <img src="sexta geração (2).jpeg" alt="consoles ">
+        </div>
+        <div class="info">
+          <h2>6ª geração: o avanço dos gráficos e a popularização dos jogos online</h2>
+          <p class="notes">
+Entre 1998 e 2006, os consoles evoluíram com gráficos realistas, mundos abertos e jogabilidade online. O PlayStation 2 se destacou como o mais vendido da história, popularizando franquias como God of War e Final Fantasy X. O Dreamcast inovou com jogo online, mas marcou a saída da Sega do mercado. O GameCube trouxe títulos memoráveis como Metroid Prime, enquanto o Xbox estreou com Halo e o pioneiro serviço Xbox Live. Essa geração consolidou os games como entretenimento de massa e deu início à era dos jogos cinematográficos.        </div>
+      </div>
+    </section>
+
+<section id="futuro-a" class="slide reveal" data-gif="1">
+
+  <div class="card two-column">
+        <div class="media"> 
+          <img src="COD.png" alt="consoles ">
+        </div>
+        <div class="info">
+          <h2>7ª geração: os consoles HD e a digitalização do conteúdo</h2>
+          <p class="notes">
+        Entre 2005 e 2017, a sétima geração trouxe gráficos em alta definição, jogos online e experiências sociais inéditas. Com Xbox 360, PlayStation 3 e Nintendo Wii, os games se tornaram mais realistas, conectados e imersivos, marcando a era do multiplayer e das grandes franquias modernas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="futuro-b" id="geracao8" class="slide reveal">
+
+  <img class="gif-dk" src="mamaco.gif" alt="Donkey Kong pulando">
+
+
+      <div class="card two-column">
+        <div class="media">
+          <img src="oitava.jpeg" alt="consoles ">
+        </div>
+        <div class="info">
+          <h2>8ª geração: os gráficos realistas e a integração com a nuvem</h2>
+          <p class="notes">
+            Entre 2012 e 2020, a oitava geração trouxe consoles mais potentes e o avanço dos jogos mobile. O PS4 liderou em vendas, o Xbox One foi seu rival direto e o Nintendo Switch se destacou pelo modo híbrido. Foi uma era de gráficos aprimorados, jogos online e da fusão entre o portátil e o doméstico.
+          </p>
+        </div>
+      </div>
+    </section>
+
+ 
+    <section id="futuro-c" class="slide reveal">
+      <div class="card two-column">
+        <div class="media">
+          <img src="nona geração.jpeg" alt="consoles ">
+        </div>
+        <div class="info">
+          <h2>9ª geração: os consoles 4K e o foco em experiências imersivas</h2>
+          <p class="notes">
+A 9ª geração começou em 2020 com o PS5, Xbox Series X|S e o Nintendo Switch OLED. Os consoles trouxeram gráficos em 4K, carregamento ultrarrápido com SSD e maior imersão. O PS5 se destacou com o controle DualSense e exclusivos como Spider-Man 2. O Xbox Series X focou em potência e no crescimento do Game Pass. Já o Switch OLED manteve a portabilidade e ganhou uma tela melhor. Também houve avanço no jogo em nuvem e no crossplay entre plataformas, tornando os games mais acessíveis e conectados.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>&copy; 2025 — Evolução dos Jogos 1DSN</footer>
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  setTimeout(() => {
+    const anyVisible = document.querySelector('.reveal.visible');
+    if (!anyVisible) {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    }
+  }, 1000);
+});
+</script>
+
+<script src="script.js" defer></script>
+  <svg class="tech-grid" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
+    <defs>
+      <pattern id="p" width="10" height="10" patternUnits="userSpaceOnUse">
+        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,.6)" stroke-width=".5"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#p)"/>
+  </svg>
+
+  <div class="scanlines" aria-hidden></div>
+  
+</body>
+</html>
